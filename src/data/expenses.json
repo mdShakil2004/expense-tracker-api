@@ -1,0 +1,16 @@
+[
+  {
+    "id": "fd51faf7-a200-45c0-bd53-0a256bf61ac9",
+    "title": "Groceries",
+    "amount": 150,
+    "category": "Food",
+    "date": "2024-01-15"
+  },
+  {
+    "id": "17ad91e8-efbd-4d6f-a542-a7a39e485dfe",
+    "title": "Groceries",
+    "amount": 150,
+    "category": "Food",
+    "date": "2024-01-15"
+  }
+]
